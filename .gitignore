@@ -33,6 +33,6 @@ build/
 .vscode/
 
 #env
-
+.env
 # Compiled class files
 *.class
